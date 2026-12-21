@@ -47,9 +47,7 @@ The dataset contains daily opening and closing prices for seven equities over 20
 
 Daily returns were calculated using opening and closing prices, excluding overnight price changes.
 
-**Data Source:** [Yahoo Finance](https://finance.yahoo.com/)
-
-Historical opening and closing prices were collected from Yahoo Finance for the seven equities analyzed.
+The original dataset is not included due to data redistribution restrictions. Instructions for recreating the dataset are provided in the How to Run section.
 
 ## Methodology
 
@@ -127,33 +125,61 @@ The first three principal components explained approximately 83.45% of total var
 
 ## How to Run
 
-1. Clone the repository.
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/hamleypacheco/financial-portfolio-pca.git
-```
-
-2. Navigate to the project directory.
-
-```bash
 cd financial-portfolio-pca
 ```
 
-3. Install the required dependencies.
+### 2. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Place a file named `stocks.xlsx` in the project directory containing two worksheets named `Open` and `Close`, with dates in the first column and stock tickers as column headers.
+### 3. Prepare the Dataset
 
-5. Launch Jupyter Notebook.
+Historical stock prices can be obtained from [Yahoo Finance](https://finance.yahoo.com/).
+
+Collect daily opening and closing prices for the following equities:
+
+- AAPL
+- MSFT
+- LITE
+- WMT
+- XOM
+- SPCX
+- MP
+
+**Date Range:** September 4, 2026 – October 2, 2026  
+**Frequency:** Daily  
+**Trading Days:** 20
+
+Create an Excel workbook named `stocks.xlsx` containing two worksheets:
+
+- `Open` — Daily opening prices
+- `Close` — Daily closing prices
+
+Both worksheets must follow the same structure:
+
+| Date | AAPL | MSFT | LITE | WMT | XOM | SPCX | MP |
+|------|------|------|------|-----|-----|------|----|
+| 2026-09-04 | ... | ... | ... | ... | ... | ... | ... |
+| 2026-09-08 | ... | ... | ... | ... | ... | ... | ... |
+| 2026-09-09 | ... | ... | ... | ... | ... | ... | ... |
+
+Use the Close column rather than Adjusted Close.
+
+Place `stocks.xlsx` in the same directory as the Jupyter Notebook.
+
+### 4. Launch Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-6. Open `financial_portfolio_pca.ipynb` and run all cells sequentially.
+Open `financial_portfolio_pca.ipynb` and select **Restart Kernel and Run All Cells** to execute the complete analysis.
 
 ## Author
 
