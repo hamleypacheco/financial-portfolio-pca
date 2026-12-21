@@ -183,8 +183,6 @@ Open `financial_portfolio_pca.ipynb` and select **Restart Kernel and Run All Cel
 
 ## Author
 
-**Hamley Pacheco**  
-B.S. in Mathematical Sciences
-Florida International University Student - Honors College
+Hamley Pacheco , Florida International University, Mathematical Sciences
 
 [GitHub](https://github.com/hamleypacheco)
